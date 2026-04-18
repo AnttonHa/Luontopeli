@@ -1,0 +1,33 @@
+# Android Studio & Gradle
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Kuvat ja testitulokset
+/screenshots
+/test-reports
+
+# --- SECRETS (TÄRKEÄT) ---
+# Firebase-konfiguraatio
+app/google-services.json
+
+# Allekirjoitusavaimet (Keystores)
+*.jks
+*.keystore
+*.p12
+
+# Paikalliset asetukset ja API-avaimet
+local.properties
+
+# OS-spesifit tiedostot
+.DS_Store
+Thumbs.db
+
+*.log
+hs_err_pid*
+replay_pid*
